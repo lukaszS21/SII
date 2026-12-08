@@ -1,6 +1,6 @@
 package Zadanie11;
 
-public abstract class Employee {
+public abstract class Employee implements Person {
     protected final String lastName;
     protected final int id;
     protected final String firstName;

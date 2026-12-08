@@ -1,13 +1,13 @@
 package Zadanie11;
 
-public class UoP extends Employee {
+public class UoP extends Employee implements Pay, Vacation  {
     public UoP(String lastName, int id, String firstName) {
         super(lastName, id, firstName);
     }
 
 
     public void pay() {
-        System.out.println("Wynagrodzenie:");
+        System.out.println("Wynagrodzenie:200");
     }
 
     public void pit() {
@@ -24,5 +24,9 @@ public class UoP extends Employee {
         pay();
         vacation();
         pit();
+    }
+    @Override
+    public void vac() {
+        System.out.println("10dni");
     }
 }

@@ -1,13 +1,13 @@
 package Zadanie11;
 
-import java.util.List;
+public class B2B extends Employee implements Pay{
 
-public class B2B extends Employee{
     public B2B(String lastName, int id, String firstName) {
         super(lastName, id, firstName);
     }
+
     public void pay(){
-        System.out.println("Wynagrodzenie:");
+        System.out.println("Wynagrodzenie:10000 ");
     }
 
     public void paymentType(){
@@ -16,7 +16,6 @@ public class B2B extends Employee{
 
     @Override
     public void generateReport() {
-        System.out.println("Raport:" + firstName + "," + lastName + "," + id);
         pay();
         paymentType();
     }
